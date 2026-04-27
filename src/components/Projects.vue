@@ -50,7 +50,7 @@ const projects = ref([
     title: 'Restoria Restaurant',
     description: 'Fine dining restaurant website with elegant design.',
     image: '/Images/Restoria.png',
-    link: 'https://ymoshood868-a11y.github.io/Restoria-Restaurant/',
+    link: 'https://ymoshood868-a11y.github.io/Restaurant-/',
     tech: ['Vue.js', 'Bootstrap']
   },
   {
